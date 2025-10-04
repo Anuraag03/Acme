@@ -1,2 +1,2 @@
 # Acme 
-## One stop solution for your finances
+One stop solution for your finances
